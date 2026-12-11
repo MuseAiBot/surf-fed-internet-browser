@@ -1,6 +1,8 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=surf-fed-internet-browser&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="surf-fed-internet-browser banner" />
 # surf-fed-internet-browser
+
+![surf-fed-internet-browser](assets/hero.svg)
 > Surf FED — a minimal tabbed Electron browser with Chrome-style extension support (Manifest V2/V3), including built-in Ad Blocker, Dark Reader, and Page Info examples.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
